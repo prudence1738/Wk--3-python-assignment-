@@ -12,5 +12,3 @@ This repository contains a Python program that calculates the final price of an 
   - Original price of the item
   - Discount percentage
 - The program prints the final price accordingly.
-
-## Example
